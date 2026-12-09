@@ -176,7 +176,7 @@ static char *mpfs_pinctrl_function_names[] = {
 	"misc",
 	"reserved",
 	"gpio",
-	"fabric test",
+	"fabric-test",
 	"tied-low",
 	"tied-high",
 	"tristate"
