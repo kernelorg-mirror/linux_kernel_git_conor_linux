@@ -283,7 +283,7 @@ static int mpfs_pinctrl_check_lockdown(struct mpfs_pinctrl *pctrl, unsigned int 
 	}
 
 	return 0;
-};
+}
 
 static void mpfs_pinctrl_dbg_show(struct pinctrl_dev *pctrl_dev, struct seq_file *seq,
 				  unsigned int pin)
